@@ -15,15 +15,15 @@
   </a>
   <br>
   <a href="https://laravel.com" target="_blank">
-    <img src="public/img/3.jpg" width="100%" alt="Laravel Logo">
+    <img src="public/img/3.png" width="100%" alt="Laravel Logo">
   </a>
   <br>
   <a href="https://laravel.com" target="_blank">
-    <img src="public/img/4.jpg" width="100%" alt="Laravel Logo">
+    <img src="public/img/4.png" width="100%" alt="Laravel Logo">
   </a>
    <br>
   <a href="https://laravel.com" target="_blank">
-    <img src="public/img/5.jpg" width="100%" alt="Laravel Logo">
+    <img src="public/img/5.png" width="100%" alt="Laravel Logo">
   </a>
 </p>
 
